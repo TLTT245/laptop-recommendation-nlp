@@ -9,8 +9,10 @@ Pipeline (`recommender.py`): text preprocessing, entity and intent extraction, r
 | `gradio_app.py` | Web demo |
 | `compare_search_methods.py` | Semantic, TF-IDF and hybrid search side by side |
 | `ranking_metrics.py` | Precision@K, Recall@K and other ranking metrics |
-| `phobert_ner/` | Synthetic NER data and PhoBERT NER training |
-| `crawler/` | Product page crawler |
+| `phobert_ner/generate_ner_dataset.py` | Generate synthetic NER training data |
+| `phobert_ner/train_phobert_ner.py` | Train PhoBERT for NER |
+| `crawler/crawl_fptshop.py` | Product page crawler |
+| `data/synonym_map.json`, `ner/ner_entities.json` | Synonyms and entity lists |
 
 ## Usage
 
