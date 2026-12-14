@@ -1,0 +1,26 @@
+{
+  "gaming": [
+    "game",
+    "fps",
+    "genshin",
+    "valorant",
+    "lol",
+    "csgo"
+  ],
+
+  "đồ họa": [
+    "designer",
+    "render",
+    "premiere",
+    "after effect",
+    "blender"
+  ],
+
+  "lập trình": [
+    "code",
+    "coding",
+    "developer",
+    "backend",
+    "frontend"
+  ]
+}
